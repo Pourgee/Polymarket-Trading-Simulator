@@ -1,0 +1,35 @@
+api:
+  clob_url: "https://clob.polymarket.com"
+  gamma_url: "https://gamma-api.polymarket.com"
+  ws_market_url: "wss://ws-subscriptions-clob.polymarket.com/ws/market"
+  ws_user_url: "wss://ws-subscriptions-clob.polymarket.com/ws/user"
+
+rate_limits:
+  market_data_per_hour: 1000
+  trading_per_minute: 60
+  general_per_minute: 100
+  backoff_seconds:
+    initial: 1
+    max: 60
+
+storage:
+  duckdb_path: "data/polymarket.duckdb"
+
+strategy_defaults:
+  min_edge: 0.05
+  min_confidence: 0.4
+  min_liquidity: 1000.0
+  min_time_to_resolution_hours: 24
+  order_type: "GTC"
+
+risk_management:
+  per_market_exposure: 0.05
+  total_exposure: 0.40
+  daily_loss_limit: 0.03
+  stop_loss: 0.15
+  circuit_breaker: 0.05
+
+llm:
+  endpoint: null
+  api_key: null
+  calls_per_minute: 30

@@ -1,0 +1,22 @@
+Metadata-Version: 2.4
+Name: polymarket-sim
+Version: 0.1.0
+Summary: Polymarket signal-based algorithmic trading simulator
+Author: Your Name
+License: MIT
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: py-clob-client
+Requires-Dist: httpx
+Requires-Dist: websockets
+Requires-Dist: pydantic>=2.0
+Requires-Dist: pyyaml
+Requires-Dist: duckdb
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: rich
+Requires-Dist: scikit-learn
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: pytest-asyncio; extra == "dev"
+Requires-Dist: pytest-cov; extra == "dev"

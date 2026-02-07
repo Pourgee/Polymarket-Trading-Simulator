@@ -1,0 +1,14 @@
+py-clob-client
+httpx
+websockets
+pydantic>=2.0
+pyyaml
+duckdb
+pandas
+numpy
+rich
+pytest
+pytest-asyncio
+pytest-cov
+scikit-learn
+matplotlib
